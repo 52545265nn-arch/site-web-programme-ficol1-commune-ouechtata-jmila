@@ -1,0 +1,58 @@
+import React from "react";
+import { useRoute } from "wouter";
+import projectsData from "../data/projects.json"; 
+import { BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, Legend, ResponsiveContainer } from 'recharts';
+
+const FinancialPage = () => {
+    const [, params] = useRoute("/project/:id/financial");
+      const projectId = params?.id;
+        const project = projectsData.find((p) => p.id === projectId);
+
+          if (!project) return <div className="p-20 text-center">Projet non trouvé.</div>;
+
+            return (
+                <div className="p-8 max-w-6xl mx-auto font-sans bg-slate-50 min-h-screen">
+                      <h1 className="text-2xl font-bold mb-8 text-slate-900">Analyse : {project.title}</h1>
+
+                            {/* Graphique Section */}
+                                  <div className="bg-white p-6 rounded-xl shadow-sm border mb-8" style={{ height: 400 }}>
+                                            <ResponsiveContainer width="100%" height="100%">
+                                                        <BarChart data={project.financeData}>
+                                                                      <CartesianGrid strokeDasharray="3 3" vertical={false} />
+                                                                                  <XAxis dataKey="name" />
+                                                                                              <YAxis />
+                                                                                                          <Tooltip />
+                                                                                                                      <Legend verticalAlign="top" align="right" />
+                                                                                                                                  <Bar dataKey="budget" fill="#1e3a8a" name="Budget" radius={[4, 4, 0, 0]} />
+                                                                                                                                              <Bar dataKey="paid" fill="#10b981" name="Payé" radius={[4, 4, 0, 0]} />
+                                                                                                                                                        </BarChart>
+                                                                                                                                                                </ResponsiveContainer>
+                                                                                                                                                                      </div>
+
+                                                                                                                                                                            {/* Table Section */}
+                                                                                                                                                                                  <div className="bg-white rounded-xl shadow-sm border overflow-hidden">
+                                                                                                                                                                                          <table className="w-full text-left border-collapse">
+                                                                                                                                                                                                    <thead className="bg-slate-50">
+                                                                                                                                                                                                                <tr>
+                                                                                                                                                                                                                              <th className="p-4 border-b">Mois</th>
+                                                                                                                                                                                                                                            <th className="p-4 border-b text-right">Budget (DT)</th>
+                                                                                                                                                                                                                                                          <th className="p-4 border-b text-right">Payé (DT)</th>
+                                                                                                                                                                                                                                                                      </tr>
+                                                                                                                                                                                                                                                                                </thead>
+                                                                                                                                                                                                                                                                                          <tbody>
+                                                                                                                                                                                                                                                                                                      {project.financeData.map((item, index) => (
+                                                                                                                                                                                                                                                                                                                    <tr key={index} className="hover:bg-slate-50 border-t">
+                                                                                                                                                                                                                                                                                                                                    <td className="p-4">{item.name}</td>
+                                                                                                                                                                                                                                                                                                                                                    <td className="p-4 text-right font-mono text-slate-900">{Number(item.budget).toLocaleString()}</td>
+                                                                                                                                                                                                                                                                                                                                                                    <td className="p-4 text-right font-mono text-emerald-600">{Number(item.paid).toLocaleString()}</td>
+                                                                                                                                                                                                                                                                                                                                                                                  </tr>
+                                                                                                                                                                                                                                                                                                                                                                                              ))}
+                                                                                                                                                                                                                                                                                                                                                                                                        </tbody>
+                                                                                                                                                                                                                                                                                                                                                                                                                </table>
+                                                                                                                                                                                                                                                                                                                                                                                                                      </div>
+                                                                                                                                                                                                                                                                                                                                                                                                                          </div>
+                                                                                                                                                                                                                                                                                                                                                                                                                            );
+                                                                                                                                                                                                                                                                                                                                                                                                                            };
+
+                                                                                                                                                                                                                                                                                                                                                                                                                            export default FinancialPage;
+                                                                                                                                                                                                                                                                                                                                                                                                                            

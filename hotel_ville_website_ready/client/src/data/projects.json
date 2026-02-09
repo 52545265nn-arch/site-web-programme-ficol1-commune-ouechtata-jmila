@@ -1,0 +1,43 @@
+[
+  {
+    "id": "hotel-de-ville",
+    "title": "Construction de l'Hôtel de Ville",
+    "financeData": [
+      { "name": "Etudes", "budget": 52628.000, "paid": 52628.000 },
+      { "name": "Travaux", "budget": 1188350.000, "paid": 1159117.263 },
+      { "name": "Contrôle Technique", "budget": 4554.538, "paid": 0 },
+      { "name": "Acquisition Terrain", "budget": 84000.000, "paid": 0 }
+    ]
+  },
+  {
+    "id": "parc-municipal",
+    "title": "Parc Municipal / Dépôt",
+    "financeData": [
+      { "name": "Acquisition Terrain", "budget": 0, "paid": 0 },
+      { "name": "Etude Géotechnique", "budget": 0, "paid": 0 },
+      { "name": "Etudes Ingénierie", "budget": 0, "paid": 0 },
+      { "name": "Suivi et Contrôle", "budget": 0, "paid": 0 },
+      { "name": "Travaux de Construction", "budget": 0, "paid": 0 }
+    ]
+  },
+  {
+    "id": "voiries",
+    "title": "Réhabilitation des Voiries",
+    "financeData": [
+      { "name": "Tranche 1", "budget": 0, "paid": 0 },
+      { "name": "Tranche 2", "budget": 0, "paid": 0 },
+      { "name": "Tranche 3", "budget": 0, "paid": 0 },
+      { "name": "Etudes", "budget": 0, "paid": 0 },
+      { "name": "Contrôle", "budget": 0, "paid": 0 }
+    ]
+  },
+  {
+    "id": "materiel-proprete",
+    "title": "Matériel de Propreté",
+    "financeData": [
+      { "name": "Camion à benne", "budget": 0, "paid": 0 },
+      { "name": "Tracteur Agricole", "budget": 0, "paid": 0 },
+      { "name": "Autres Equipements", "budget": 0, "paid": 0 }
+    ]
+  }
+]

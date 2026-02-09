@@ -1,0 +1,31 @@
+# Netlify Configuration File
+# This file configures how Netlify builds and deploys your site
+
+[build]
+  # Build command
+  command = "pnpm build"
+  
+  # Directory to publish
+  publish = "dist"
+
+[build.environment]
+  # Node version
+  NODE_VERSION = "18.19.0"
+
+# Redirect all non-file requests to index.html for SPA routing
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+# Cache headers for static assets
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+# Cache headers for HTML
+[[headers]]
+  for = "/*.html"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
