@@ -113,7 +113,7 @@ export default function AboutFICOL() {
                     <h3 className="text-xl font-bold text-blue-600 mb-4">Réalisation</h3>
                     <p className="text-gray-700 mb-2"><strong>Entreprises :</strong> ISB (Lots 1 & 3), SOGETRA (Lot 2)</p>
                     <p className="text-gray-700 mb-2"><strong>Étude et Contrôle :</strong> BEces</p>
-                    <p className="text-gray-700 mb-4"><strong>Budget :</strong> 4,328.75 M TND</p>
+                    <p className="text-gray-700 mb-4"><strong>Budget :</strong> 4,328.75 k TND</p>
                   </div>
                   <div>
                     <Link href="/roads-about">
