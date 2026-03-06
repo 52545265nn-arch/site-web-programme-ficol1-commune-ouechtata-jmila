@@ -277,15 +277,15 @@ export default function Financial() {
               <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
                 <div className="bg-white p-4 rounded-lg shadow-sm border border-orange-100">
                   <p className="text-xs text-orange-600 font-bold uppercase mb-1">Montant de la hausse</p>
-                  <p className="text-2xl font-black text-gray-800">76.312 <span className="text-sm font-medium">mDT</span></p>
+                  <p className="text-2xl font-black text-gray-800">79.317 <span className="text-sm font-medium">mDT</span></p>
                 </div>
                 <div className="bg-white p-4 rounded-lg shadow-sm border border-orange-100">
                   <p className="text-xs text-orange-600 font-bold uppercase mb-1">Ratio / Travaux Initiaux</p>
-                  <p className="text-2xl font-black text-orange-600">7.40%</p>
+                  <p className="text-2xl font-black text-orange-600">7.69%</p>
                 </div>
                 <div className="bg-white p-4 rounded-lg shadow-sm border border-orange-100">
                   <p className="text-xs text-orange-600 font-bold uppercase mb-1">Ratio / Budget Total</p>
-                  <p className="text-2xl font-black text-green-700">5.74%</p>
+                  <p className="text-2xl font-black text-green-700">5.97%</p>
                 </div>
               </div>
             </div>
@@ -305,7 +305,7 @@ export default function Financial() {
               </div>
               <div className="bg-white rounded-lg shadow-lg p-8 border-t-4 border-green-600">
                 <h3 className="text-lg font-bold text-gray-800 mb-2">Avancement</h3>
-                <p className="text-3xl font-bold text-green-600">93,1%</p>
+                <p className="text-3xl font-bold text-green-600">93,09%</p>
                 <p className="text-gray-600 mt-2">Du projet</p>
               </div>
             </div>

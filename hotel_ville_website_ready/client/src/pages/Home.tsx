@@ -42,17 +42,26 @@ export default function Home() {
   animate={{ opacity: 1, y: 0 }}
   className="inline-block px-4 py-1.5 bg-orange-500 text-white font-bold"
 >
-  Projet de développement de commune ouechtata-jmila programme FICOL1
+ Les projets de la commune d'Ouechtata-Jmila, financés par la KfW dans le cadre du programme FICOL 1
 </motion.div>
 
 {/* Le nouveau cadre bleu - placé en dessous */}
 <div className="mt-4 p-3 bg-blue-100 border-l-4 border-blue-500 rounded-sm max-w-lg">
-  <p className="text-2xl font-bold text-blue-600 mb-3">
-    les projets sont Hôtel de Ville /parc municipale / acquisition de matériel roulant /réhabilitation des voiries / mise en service des applications
-Commune de Ouechtata-Jmila
-
-Un projet de développement majeur financé par la KfW et réalisé par SOGETRA kamel soltani , SOGETRA lotfi aouadi , ISB Nabih krayem ,Ste Taher mansouri ,BEces ,Assistas . représentant l'engagement envers le développement infrastructurel et administratif de la commune de ouechtata-jmila .
-  </p>
+  <p className="text-2xl font-bold text-blue-600 mb-3 whitespace-pre-line">
+{`les projets sont construction d'un Hôtel de Ville / 
+construction d'un parc municipal / 
+acquisition de matériel roulant / 
+réhabilitation des voiries / 
+mise en service des applications administratives.
+Les projets de la Commune de Ouechtata-Jmila constituent des projets de développement majeur. Ils témoignent d'un engagement fort envers le développement infrastructurel et administratif de la commune.
+Détails des projets :
+Hôtel de Ville : SOGETRA (Kamel Soltani)
+Réhabilitation de la voirie (lots 1 et 3) : ISB (Nabih Krayem)
+Réhabilitation de la voirie (lot 2) : SOGETRA (Lotfi Aouadi)
+Parc municipal : Ste Taher Mansouri
+Suivi et contrôle (Infrastructure) : BEces
+Suivi et contrôle (Bâtiment civil) : Asista`}
+</p>
 </div>
             </div>
 
@@ -134,8 +143,7 @@ Un projet de développement majeur financé par la KfW et réalisé par SOGETRA 
             </p>
             <div className="h-1.5 w-24 bg-blue-600 mt-4 mb-6 mx-auto md:mx-0"></div>
             <p className="text-gray-600 max-w-3xl leading-relaxed text-center md:text-left mx-auto md:mx-0">
-              Ce projet consiste en la construction d'un nouveau siège administratif moderne 
-              pour la commune d'Ouechtata-Jmila, afin d'améliorer la qualité des services publics.
+              Ce projet, conçu par les architectes [Mr walid zouaghi et Mr bassem ouechtati], ainsi que par les ingénieurs conseillers spécialisés — en structures et réseaux divers [Mr zouhir jabri], en fluides [Mr fathi ayari], et en électricité [Mr habib hannachi] — vise la construction d’un siège administratif moderne pour la commune d’Ouechtata-Jmila, afin d’améliorer la qualité des services publics
             </p>
           </div>
 

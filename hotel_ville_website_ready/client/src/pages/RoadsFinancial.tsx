@@ -18,8 +18,8 @@ export default function RoadsFinancial() {
     },
     {
       name: "Lot 3",
-      estimationInitiale: 1316917.5,
-      paiements: 1316917.5,
+      estimationInitiale: 1316867.864,
+      paiements: 1316867.864,
       avancementExecution: 102.73,
       avancementFinancier: 100,
       depassement: 2.70
